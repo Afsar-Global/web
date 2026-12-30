@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Afşar Global web sitesi taslakları</title>
+<meta name="description" content="Afşar Global’in yeni web sitesi için hazırlanan tasarım taslakları.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Afşar Global web sitesi taslakları">
+<meta property="og:description" content="Yeni web sitesi için hazırlanan tasarım taslakları. Bilgisayarda ve telefonda gezilebilir.">
+<meta property="og:image" content="https://avsar-global.github.io/web/onizleme/paylasim.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="ortak/logo-isaret.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap">
+<style>
+:root { --lacivert: #06223f; --mavi: #2362a5; --soluk: #52677c; --cik: cubic-bezier(.23, 1, .32, 1); }
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: var(--lacivert); font: 400 1.0625rem/1.5 Archivo, "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+h1, h2, p, ol { margin: 0; padding: 0; }
+.ic { max-width: 1720px; margin: 0 auto; padding: clamp(28px, 4vw, 64px) clamp(20px, 5vw, 84px) clamp(56px, 7vw, 120px); }
+.logo { display: block; width: 190px; height: auto; }
+.bas { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 20px 48px; align-items: end; margin: clamp(40px, 7vw, 104px) 0 clamp(36px, 5vw, 76px); }
+h1 { font-size: clamp(2.1rem, 4.6vw, 4.6rem); font-weight: 560; font-stretch: 114%; letter-spacing: -.024em; line-height: 1.02; text-wrap: balance; }
+.bas p { max-width: 40ch; font-size: 1.1875rem; color: var(--soluk); text-wrap: pretty; }
+ol { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(48px, 6vw, 104px) clamp(28px, 4.4vw, 80px); }
+li a { display: block; color: inherit; text-decoration: none; border-radius: 6px; }
+li a:focus-visible { outline: 3px solid var(--mavi); outline-offset: 10px; }
+.gorsel { position: relative; padding-bottom: 9%; }
+.gorsel img { display: block; height: auto; }
+.masa { width: 100%; border-radius: 5px; box-shadow: 0 0 0 1px #06223f24; }
+.tel { position: absolute; right: 5%; bottom: 0; width: 19%; border-radius: 10px; box-shadow: 0 0 0 1px #06223f24, 0 0 0 6px #fff; transition: transform .45s var(--cik); }
+li h2 { margin-top: 26px; font-size: clamp(1.5rem, 2.3vw, 2.3rem); font-weight: 560; font-stretch: 112%; letter-spacing: -.018em; line-height: 1.1; }
+li p { max-width: 46ch; margin-top: 10px; text-wrap: pretty; }
+.ac { display: inline-flex; align-items: center; min-height: 44px; margin-top: 10px; font-weight: 560; text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--mavi); text-underline-offset: 6px; transition: color .2s ease; }
+@media (hover: hover) { li a:hover .tel { transform: translateY(-3.5%); } li a:hover .ac { color: var(--mavi); } }
+@media (max-width: 860px) { .bas, ol { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) { .tel { transition: none; } }
+</style>
+</head>
+<body>
+<div class="ic">
+  <img class="logo" src="ortak/logo-yatay.svg" width="1690" height="568" alt="Afşar Global">
+  <main>
+    <div class="bas">
+      <h1>Yeni web siteniz için taslaklar</h1>
+      <p>Her taslak ayrı bir fikirle kuruldu. Bir taslağa basın, sayfayı aşağı kaydırın; telefonda da açabilirsiniz.</p>
+    </div>
+    <ol>
+      <li><a href="taslak-1/">
+        <div class="gorsel"><img class="masa" src="onizleme/1-masa.webp" width="1440" height="900" alt="Taslak 1, bilgisayar görünümü"><img class="tel" src="onizleme/1-tel.webp" width="390" height="844" alt="Taslak 1, telefon görünümü"></div>
+        <h2>1. Pusula</h2>
+        <p>Logodaki halka denize açılan bir pencereye, iğne de gerçek bir gemiye dönüşüyor. Aşağı kaydırınca halka pusula gibi dönüyor ve deniz ekranı kaplıyor.</p>
+        <span class="ac">Taslağı açın</span>
+      </a></li>
+      <li><a href="taslak-2/">
+        <div class="gorsel"><img class="masa" src="onizleme/2-masa.webp" width="1440" height="900" alt="Taslak 2, bilgisayar görünümü"><img class="tel" src="onizleme/2-tel.webp" width="390" height="844" alt="Taslak 2, telefon görünümü"></div>
+        <h2>2. Deniz haritası</h2>
+        <p>Bütün sayfa yaşayan bir deniz haritası. Ziyaretçi varış noktasını seçiyor, rota İstanbul’dan çiziliyor; teklif formuna yazılan şehir de haritada beliriyor.</p>
+        <span class="ac">Taslağı açın</span>
+      </a></li>
+    </ol>
+  </main>
+</div>
+</body>
+</html>
