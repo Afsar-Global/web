@@ -30,7 +30,7 @@ document.addEventListener('click', (o) => {
 
 /* ---------- giriş: beş dilim ---------- */
 const ufuk = sec('.ufuk'), D = hep('.dilim').map((e) => ({ e, harf: hep('.harf', e), m: sec('.harf text', e).textContent })), N = 5;
-let hedef = Array(N).fill(1 / N), g = [...hedef], acikNo = -1, UW = 0, UH = 0, fs = 0, kayH = 0, kay = 0, dongu = 0, son = 0, girisT = -1, elle = false;
+let hedef = Array(N).fill(1 / N), g = [...hedef], acikNo = -1, UW = 0, UH = 0, fs = 0, kayH = 0, kay = 0, dongu = 0, son = 0, girisT = null, elle = false;
 function ac(i) { if (i === acikNo) return; acikNo = i; const b = dik.matches ? .52 : .37; hedef = D.map((_, k) => i < 0 ? 1 / N : k === i ? b : (1 - b) / (N - 1)); D.forEach((d, k) => d.e.classList.toggle('acik', k === i)); uyan(); }
 function ufukOlc() { UW = ufuk.getBoundingClientRect().width; UH = ufuk.clientHeight; fs = Math.min(.188 * UW / em('A')[0], .46 * UH / CAP); for (const d of D) d.e.style.setProperty('--fs', fs.toFixed(2) + 'px'); ufukYaz(); }
 function ufukYaz() {
@@ -45,7 +45,7 @@ function don(t) {
   const dt = Math.min(.05, (t - son) / 1000); son = t; let is = false; const k = 1 - Math.exp(-dt * 7.5);
   for (let i = 0; i < N; i++) { const f = hedef[i] - g[i]; if (Math.abs(f) > .0003) { g[i] += f * k; is = true; } else g[i] = hedef[i]; }
   const f = kayH - kay; if (Math.abs(f) > .05) { kay += f * (1 - Math.exp(-dt * 5)); is = true; }
-  if (girisT >= 0) { is = true; const z = (t - girisT) / 1000; D.forEach((d, i) => { const s = d.e.style; s.setProperty('--o', cik((z - .55 - i * .07) / 1.05).toFixed(4)); s.setProperty('--cik-h', cik((z - 1.05 - i * .09) / 1.1).toFixed(4)); s.setProperty('--ceng', adim(1.75, 2.1, z).toFixed(3)); s.setProperty('--et', adim(1.5, 2, z).toFixed(3)); }); if (z > 2.7) { girisT = -1; dalga(); } }
+  if (girisT !== null) { is = true; const z = (t - girisT) / 1000; D.forEach((d, i) => { const s = d.e.style; s.setProperty('--o', cik((z - .55 - i * .07) / 1.05).toFixed(4)); s.setProperty('--cik-h', cik((z - 1.05 - i * .09) / 1.1).toFixed(4)); s.setProperty('--ceng', adim(1.75, 2.1, z).toFixed(3)); s.setProperty('--et', adim(1.5, 2, z).toFixed(3)); }); if (z > 2.7) { girisT = null; dalga(); } }
   ufukYaz(); dongu = is ? requestAnimationFrame(don) : 0;
 }
 /* açılıştan sonra beş dilim sırayla bir kez açılıp kapanır: üstüne gelince ne olacağını gösterir */

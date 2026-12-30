@@ -85,7 +85,7 @@ main :focus:not(:focus-visible) { outline: 0; }
 .ufuk-yazi a { pointer-events: auto; }
 h1 { font-size: clamp(34px, min(4.5cqw, 7.4cqh), 78px); font-weight: 680; line-height: 1.02; letter-spacing: -.022em; }
 h1 span { display: block; }
-[lang="en"] h1 { font-size: clamp(27px, min(3.2cqw, 7cqh), 66px); }
+[lang="en"] h1 { font-size: clamp(27px, min(3.2cqw, 7cqh), 66px); text-wrap: balance; }
 .ufuk-sag { display: grid; gap: 22px; }
 .eylem { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; }
 .numara { display: inline-grid; align-items: center; min-height: 48px; font-weight: 600; font-size: 20px; text-decoration: none; }

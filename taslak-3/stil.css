@@ -219,5 +219,6 @@ input[type="range"]:active::-webkit-slider-thumb { transform: scale(1.08); }
 @media (max-width: 899.98px) and (min-width: 600px) { .yazi, #ana .sol-ust, .sol-alt, .sol-orta, .sag, .ust-genis { right: 18vw; } .alt-genis { right: var(--pay); } .form-yer { right: auto; max-width: 40rem; } }
 @media (max-width: 520px) { .bilgi { grid-template-columns: 1fr; gap: 24px; } .antet dl { grid-template-columns: 1fr; } .antet dl .genis { grid-column: auto; } .form { grid-template-columns: 1fr; } .alan.yari { grid-column: 1 / -1; } .olcer-alt .dugme { width: 100%; } }
 @media (max-width: 380px) { .dil button { min-width: 32px; } .ust-logo svg { width: 100px; } }
+@media (max-width: 349.98px) { .ust-sag .dugme.kucuk { display: none; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; transition-delay: 0s !important; animation: none !important; } }
 @media print { .maket, .isaret, .anahtar, .ust { display: none; } }
