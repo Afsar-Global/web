@@ -2,6 +2,8 @@
 const TASLAKLAR = [
   { yol: 'taslak-1/', ad: 'Pusula' },
   { yol: 'taslak-2/', ad: 'Deniz haritası' },
+  { yol: 'taslak-3/', ad: 'Maket' },
+  { yol: 'taslak-4/', ad: 'Ufuk' },
 ];
 const kok = new URL('..', import.meta.url);
 const simdi = TASLAKLAR.findIndex((t) => location.pathname.includes(`/${t.yol}`));
