@@ -1,14 +1,14 @@
 # Afşar Global web sitesi taslakları
 
 Afşar Global'in yeni web sitesi için hazırlanan tasarım taslakları.
-Hepsini görmek için: https://avsar-global.github.io/web/
+Hepsini görmek için: https://afsar-global.github.io/web/
 
 | Taslak | Fikir |
 | --- | --- |
-| [1. Pusula](https://avsar-global.github.io/web/taslak-1/) | Logodaki halka denize açılan bir pencere, iğne ise bir gemi olur. |
-| [2. Deniz haritası](https://avsar-global.github.io/web/taslak-2/) | Sayfanın tamamı bir deniz haritasıdır, seçilen varışa rota çizilir. |
-| [3. Maket](https://avsar-global.github.io/web/taslak-3/) | Mavi bir plan üstünde beyaz bir liman maketi. Turuncu konteyner ziyaretçinin yüküdür ve sayfa boyunca taşınır. |
-| [4. Ufuk](https://avsar-global.github.io/web/taslak-4/) | Firmanın adı, beş hizmetin fotoğrafında ufuk çizgisinden yükselir. |
+| [1. Pusula](https://afsar-global.github.io/web/taslak-1/) | Logodaki halka denize açılan bir pencere, iğne ise bir gemi olur. |
+| [2. Deniz haritası](https://afsar-global.github.io/web/taslak-2/) | Sayfanın tamamı bir deniz haritasıdır, seçilen varışa rota çizilir. |
+| [3. Maket](https://afsar-global.github.io/web/taslak-3/) | Mavi bir plan üstünde beyaz bir liman maketi. Turuncu konteyner ziyaretçinin yüküdür ve sayfa boyunca taşınır. |
+| [4. Ufuk](https://afsar-global.github.io/web/taslak-4/) | Firmanın adı, beş hizmetin fotoğrafında ufuk çizgisinden yükselir. |
 
 Sayfalar Türkçe açılır; İngilizcesi için adresin sonuna `?dil=en` ekleyin.
 Taslaklardaki teklif formları henüz bir yere gönderim yapmaz.
