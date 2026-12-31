@@ -215,7 +215,7 @@ h2 .im { display: block; width: 120px; height: 14px; margin-bottom: .32em; }
   .acilis .dugme { width: 100%; }
   #teklif, #iletisim { scroll-margin-top: var(--ust-boy); }
   .son { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 40px 20px calc(40px + env(safe-area-inset-bottom)); }
-  .sunum-serit { left: auto !important; bottom: auto !important; right: 22px !important; top: 82px !important; }
+  .sunum-serit { left: auto !important; bottom: auto !important; right: 25px !important; top: 124px !important; border-right: 1px solid #1b243033 !important; border-radius: 8px !important; }
 }
 @media (min-width: 600px) and (max-width: 899.98px) { :root { --har: 44svh; } }
 @media (max-width: 520px) {

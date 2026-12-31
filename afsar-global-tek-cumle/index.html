@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Afşar Global: Tek cümle (taslak 5)</title>
+<meta name="description" content="Afşar Global için web sitesi taslağı 5: yükünüzü bir cümleyle yazın, sayfa anlasın ve araca yüklesin.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Afşar Global: Tek cümle">
+<meta property="og:description" content="Yükünüzü bir cümleyle yazın, fiyatı aynı gün gönderelim.">
+<meta property="og:image" content="https://afsar-global.github.io/web/onizleme/5-paylasim.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../ortak/logo-isaret.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="stil.css">
+<script type="module" src="sayfa.js"></script>
+</head>
+<body>
+<a class="atla" href="#icerik" data-en="Skip to content">İçeriğe geç</a>
+
+<header class="ust" id="ust">
+  <a class="ust-logo" href="#ana" aria-label="Afşar Global, sayfanın başı" data-en-aria-label="Afşar Global, top of page"><svg viewBox="0 0 1690 568" aria-hidden="true"><use href="../ortak/logo.svg#yatay"/></svg></a>
+  <nav class="ust-nav" id="menu" aria-label="Ana menü" data-en-aria-label="Main menu">
+    <a href="#hizmetler" data-en="Services">Hizmetler</a>
+    <a href="#ilerleyis" data-en="How it works">Nasıl ilerliyor</a>
+    <a href="#sorular" data-en="Questions">Sorular</a>
+    <a href="#hakkimizda" data-en="About">Hakkımızda</a>
+    <a href="#iletisim" data-en="Contact">İletişim</a>
+  </nav>
+  <div class="ust-sag">
+    <a class="ust-tel" href="tel:+905368779970">0536 877 99 70</a>
+    <div class="dil" role="group" aria-label="Dil" data-en-aria-label="Language">
+      <button type="button" data-dil="tr" aria-pressed="true" lang="tr" title="Türkçe">TR</button>
+      <button type="button" data-dil="en" aria-pressed="false" lang="en" title="English">EN</button>
+    </div>
+    <a class="dugme kucuk" href="#ana" id="ustYaz" data-en="Get a price">Fiyat alın</a>
+    <button class="menu-dugme" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menü" data-en-aria-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="icerik">
+  <section class="ana" id="ana" aria-labelledby="ana-bas">
+    <form class="cumle" id="form" novalidate>
+      <h1 id="ana-bas" data-en="Describe your cargo in one sentence. We send the price the same day.">Yükünüzü bir cümleyle yazın, fiyatı aynı gün gönderelim.</h1>
+      <div class="alan" id="alan">
+        <div class="boya" id="boya" aria-hidden="true">Bursa’dan Hamburg’a 12 palet tekstil</div>
+        <textarea id="cumle" rows="1" spellcheck="false" autocomplete="off" autocapitalize="sentences" enterkeyhint="done" aria-label="Yükünüzü anlatan cümle. Örneğin: Bursa’dan Hamburg’a 12 palet tekstil" data-en-aria-label="A sentence about your cargo. For example: 12 pallets of textiles from Bursa to Hamburg"></textarea>
+      </div>
+      <div class="ornekler" id="ornekler">
+        <span class="ornek-ad" data-en="Examples">Örnekler</span>
+        <button type="button" class="ornek" data-ornek="0" data-en="Pallets by road">Karayoluyla palet</button>
+        <button type="button" class="ornek" data-ornek="1" data-en="Containers by sea">Denizden konteyner</button>
+        <button type="button" class="ornek" data-ornek="2" data-en="Urgent by air">Uçakla acil parça</button>
+        <button type="button" class="ornek" data-ornek="3" data-en="Rail to Asia">Trenle Asya</button>
+        <button type="button" class="ornek-dur" id="dur" aria-label="Örnekleri durdur" data-en-aria-label="Stop the examples"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="dur-1" d="M5 3v10M11 3v10"/><path class="dur-2" d="M5 3l8 5-8 5z"/></svg></button>
+      </div>
+      <div class="anlasilan">
+        <label class="goz"><span data-en="From">Nereden</span><input id="den" autocomplete="off" list="yerler" placeholder="Şehir" data-en-placeholder="City"></label>
+        <label class="goz"><span data-en="To">Nereye</span><input id="e" autocomplete="off" list="yerler" placeholder="Şehir" data-en-placeholder="City"></label>
+        <label class="goz genis"><span data-en="Cargo">Yük</span><input id="yuk" autocomplete="off" placeholder="Kaç palet, konteyner, kilo?" data-en-placeholder="Pallets, containers, kilos?"></label>
+        <label class="goz"><span data-en="By">Yol</span><select id="yol"><option value="kara" data-en="Road">Karayolu</option><option value="deniz" data-en="Sea">Denizyolu</option><option value="demir" data-en="Rail">Demiryolu</option><option value="hava" data-en="Air">Havayolu</option></select></label>
+        <a class="dugme" id="gonder" href="https://wa.me/905368779970" target="_blank" rel="noopener"><span class="d-yaz" data-en="Write your own">Kendi yükünüzü yazın</span><span class="d-wa" data-en="Send on WhatsApp">WhatsApp’tan gönderin</span></a>
+        <datalist id="yerler"></datalist>
+      </div>
+      <div class="alt-satir">
+        <p id="aciklama" aria-live="polite">12 palet, tırın üçte birini doldurur. Yalnızca kapladığınız yer kadar ödersiniz.</p>
+        <a class="metin-bag" id="posta" href="mailto:pricing@afsarglobal.com" data-en="Send by email instead">E-postayla gönderin</a>
+      </div>
+    </form>
+    <div class="yol" id="yolSahne" aria-hidden="true">
+      <div class="sahne kara" data-sahne="kara"><div class="akan"></div></div>
+      <div class="sahne deniz" data-sahne="deniz"><div class="akan"></div></div>
+      <div class="sahne demir" data-sahne="demir"><div class="akan"></div><i class="ray"></i><i class="ray iki"></i></div>
+      <div class="sahne hava" data-sahne="hava"><div class="akan"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div>
+    </div>
+  </section>
+
+  <section class="bolum" id="hizmetler" aria-labelledby="hizmet-bas">
+    <div class="bas">
+      <h2 id="hizmet-bas" data-en="Write it the way you would say it.">Nasıl söylerseniz öyle yazın.</h2>
+      <p data-en="Tap a sentence and it goes into the box at the top. If something is missing, we ask.">Bir cümleye basın, yukarıdaki kutuya yazılsın. Eksik kalanı biz sorarız.</p>
+    </div>
+    <ul class="soyle">
+      <li data-renk="deniz"><h3 data-en="Sea freight">Denizyolu</h3><button type="button" data-cumle="Şanghay’dan İstanbul’a 2 konteyner ayakkabı" data-cumle-en="2 containers of shoes from Shanghai to Istanbul">Şanghay’dan İstanbul’a 2 konteyner ayakkabı</button><p data-en="Full container, shared container, Ro-Ro">Tam konteyner, parsiyel konteyner, Ro-Ro</p></li>
+      <li data-renk="kara"><h3 data-en="Road freight">Karayolu</h3><button type="button" data-cumle="Konya’dan Milano’ya yarım tır mobilya" data-cumle-en="Half truck of furniture from Konya to Milan">Konya’dan Milano’ya yarım tır mobilya</button><p data-en="Full load, part load, chilled, mega trailer">Tam araç, parsiyel, frigorifik, mega tır</p></li>
+      <li data-renk="demir"><h3 data-en="Rail freight">Demiryolu</h3><button type="button" data-cumle="Xi’an’dan İzmit’e 3 konteyner elektronik" data-cumle-en="3 containers of electronics from Xi’an to Izmit">Xi’an’dan İzmit’e 3 konteyner elektronik</button><p data-en="Block train, intermodal, China–Europe corridor">Blok tren, intermodal, Çin–Avrupa koridoru</p></li>
+      <li data-renk="hava"><h3 data-en="Air freight">Havayolu</h3><button type="button" data-cumle="Bursa’dan Paris’e acil 6 palet otomotiv parçası" data-cumle-en="Urgent, 6 pallets of car parts from Bursa to Paris">Bursa’dan Paris’e acil 6 palet otomotiv parçası</button><p data-en="Express, charter, special cargo">Ekspres kargo, charter uçuş, özel kargo</p></li>
+      <li data-renk="kara"><h3 data-en="Oversize and project">Açık yük ve proje</h3><button type="button" data-cumle="Ankara’dan Bakü’ye 38 tonluk pres" data-cumle-en="38-ton press from Ankara to Baku">Ankara’dan Bakü’ye 38 tonluk pres</button><p data-en="Out of gauge, heavy lift, project management">Gabari dışı, ağır yük, proje yönetimi</p></li>
+      <li data-renk="kara"><h3 data-en="Cold chain and storage">Soğuk zincir ve depo</h3><button type="button" data-cumle="Mersin’den Sofya’ya 18 palet soğuk narenciye" data-cumle-en="18 pallets of chilled fruit from Mersin to Sofia">Mersin’den Sofya’ya 18 palet soğuk narenciye</button><p data-en="General, cold and bonded storage in Istanbul">İstanbul’da genel, soğuk ve gümrüklü depo</p></li>
+    </ul>
+  </section>
+
+  <section class="ilerleyis" id="ilerleyis" aria-labelledby="iler-bas">
+    <div class="serit" aria-hidden="true"><svg class="dik" viewBox="-190 -60 380 1960"></svg></div>
+    <div class="adimlar">
+      <h2 id="iler-bas" data-en="After you press send">Gönderdikten sonra</h2>
+      <ol>
+        <li><h3 data-en="Same day: your price arrives.">Aynı gün fiyatınız gelir.</h3><p data-en="Which route, which vehicle, how much and how long: all in one reply.">Hangi yol, hangi araç, kaça ve ne kadar sürede: hepsi tek yanıtta.</p></li>
+        <li><h3 data-en="Same working day: your approval is processed.">Aynı iş günü onayınız işleme girer.</h3><p data-en="We book the vehicle and tell you when loading starts.">Aracı ayırır, yükleme saatini size bildiririz.</p></li>
+        <li><h3 data-en="On the way: you can follow it.">Yol boyunca yükünüzü izlersiniz.</h3><p data-en="Live tracking and digital reports show where it is. If you would rather ask, we are one call away.">Anlık takip ve dijital rapor nerede olduğunu gösterir. Sormak isterseniz bir telefon uzaktayız.</p></li>
+        <li><h3 data-en="At the door: we hand it over.">Kapıda teslim ederiz.</h3><p data-en="Customs clearance and, if needed, storage are included until it reaches the address.">Gümrükleme ve gerekirse depolama dahil, varış adresine kadar biz ilgileniriz.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="bolum sorular" id="sorular" aria-labelledby="soru-bas">
+    <div class="bas dik-bas">
+      <h2 id="soru-bas" data-en="Before you ask">Merak edilenler</h2>
+      <p data-en="Not here? Call or write, we answer on working days between 09:00 and 18:00.">Burada yoksa arayın ya da yazın. Hafta içi 09.00–18.00 arasında yanıtlıyoruz.</p>
+      <a class="metin-bag" href="tel:+905368779970">0536 877 99 70</a>
+    </div>
+    <div class="soru-liste">
+      <details name="soru" open><summary data-en="I only have a few pallets. Do you take them?">Yüküm az, yine de alır mısınız?</summary><p data-en="Yes. Cargo that does not fill a truck or a container travels with other cargo going the same way, and you pay only for the space you use.">Evet. Aracı ya da konteyneri doldurmayan yük, aynı yöne giden yüklerle birlikte gider. Yalnızca kapladığınız yer kadar ödersiniz.</p></details>
+      <details name="soru"><summary data-en="Who handles customs?">Gümrük işlemlerini kim yapıyor?</summary><p data-en="We can handle it for you. The commercial invoice and the packing list are enough to start.">İsterseniz biz yaparız. Başlamak için ticari fatura ve çeki listesi yeterli.</p></details>
+      <details name="soru"><summary data-en="Is my cargo insured?">Yüküm sigortalı mı?</summary><p data-en="Tell us the value of the goods when you ask for a price and we add cargo insurance to the offer.">Fiyat isterken malın değerini yazın, yük sigortasını teklife ekleyelim.</p></details>
+      <details name="soru"><summary data-en="My cargo must stay cold.">Yüküm soğuk kalmalı, olur mu?</summary><p data-en="Yes. We have refrigerated trucks on the road and cold storage in Istanbul. Write the temperature you need.">Olur. Yolda frigorifik araç, İstanbul’da soğuk depo var. İstediğiniz dereceyi yazmanız yeterli.</p></details>
+      <details name="soru"><summary data-en="It does not fit in a container.">Konteynere sığmayan bir makinem var.</summary><p data-en="We carry out-of-gauge and heavy cargo too. Write its length, width, height and weight, and we choose the vehicle to match.">Gabari dışı ve ağır yük de taşıyoruz. Enini, boyunu, yüksekliğini ve ağırlığını yazın, aracı ona göre seçelim.</p></details>
+      <details name="soru"><summary data-en="Does the box above send my text anywhere?">Yukarıdaki kutuya yazdığım bir yere gidiyor mu?</summary><p data-en="No. The page reads the sentence on your own device. Nothing is sent until you press send on WhatsApp or in your email.">Hayır. Sayfa cümleyi kendi cihazınızda okur. Siz WhatsApp’ta ya da e-postada gönder tuşuna basana kadar hiçbir yere gitmez.</p></details>
+    </div>
+  </section>
+
+  <section class="biz" id="hakkimizda" aria-labelledby="biz-bas">
+    <h2 id="biz-bas" data-en="Ourselves, in one sentence">Bizi de bir cümleyle anlatalım</h2>
+    <p class="biz-cumle" data-yalniz="tr">Afşar Global <mark class="yer">1967’de İstanbul’da</mark> kuruldu, <mark>500’ü aşkın firmanın</mark> yükünü <mark class="yer">150’den fazla ülkeye</mark> taşıdı ve bugün <a href="https://www.gtran.net/com/afsarglobal2024/" target="_blank" rel="noopener">GTRAN</a> ile <a href="https://www.glafamily.com/en/member-directory" target="_blank" rel="noopener">GLA Family</a> üyesi.</p>
+    <p class="biz-cumle" data-yalniz="en">Afşar Global was founded in <mark class="yer">Istanbul in 1967</mark>, has carried cargo for <mark>more than 500 companies</mark> to <mark class="yer">over 150 countries</mark> and is a member of <a href="https://www.gtran.net/com/afsarglobal2024/" target="_blank" rel="noopener">GTRAN</a> and <a href="https://www.glafamily.com/en/member-directory" target="_blank" rel="noopener">GLA Family</a>.</p>
+    <dl class="aglar">
+      <div><dt>GTRAN</dt><dd data-en="Global Transport Network: more than 800 freight companies in over 100 countries. We have been a member since 2024.">Global Transport Network: 100’den fazla ülkede 800’ü aşkın taşımacılık firması. 2024’ten beri üyesiyiz.</dd></div>
+      <div><dt>GLA Family</dt><dd data-en="Global Logistics Associates: more than 5,000 member companies. We have been a member since 2024.">Global Logistics Associates: 5.000’den fazla üye firma. 2024’ten beri üyesiyiz.</dd></div>
+    </dl>
+  </section>
+</main>
+
+<div class="alt-cubuk" id="altCubuk"><a class="dugme acik-d" href="tel:+905368779970" data-en="Call">Arayın</a><button class="dugme" type="button" id="altYaz" data-en="Describe your cargo">Yükünüzü yazın</button></div>
+
+<footer class="son" id="iletisim">
+  <div class="son-ust">
+    <h2 data-en="Or just call.">Ya da doğrudan arayın.</h2>
+    <a class="son-tel" href="tel:+905368779970">0536 877 99 70</a>
+    <p class="mesai"><i aria-hidden="true"></i><span data-mesai></span></p>
+  </div>
+  <div class="son-alt">
+    <svg class="son-logo" viewBox="0 0 1690 568" role="img" aria-label="Afşar Global"><use href="../ortak/logo.svg#yatay"/></svg>
+    <address data-yalniz="tr">Sweet Life, Yenişehir Mah. Sümbül Sk.<br>No: 6/1 İç Kapı No: 5, Pendik / İstanbul</address>
+    <address data-yalniz="en">Sweet Life, Yenişehir Mah. Sümbül Sk.<br>No: 6/1 İç Kapı No: 5, Pendik, Istanbul, Türkiye</address>
+    <p><a href="https://wa.me/905368779970" target="_blank" rel="noopener" data-en="Message us on WhatsApp">WhatsApp’tan yazın</a><a href="mailto:pricing@afsarglobal.com">pricing@afsarglobal.com</a></p>
+    <p><span data-en="Monday to Friday, 09:00–18:00">Pazartesi–cuma, 09.00–18.00</span><span>© Afşar Global Lojistik ve Ticaret Ltd. Şti.</span></p>
+  </div>
+</footer>
+<script type="module" src="../ortak/sunum.js"></script>
+</body>
+</html>

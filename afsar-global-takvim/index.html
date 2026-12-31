@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Afşar Global: Takvim (taslak 6)</title>
+<meta name="description" content="Afşar Global için web sitesi taslağı 6: yükünüzün hangi gün varacağını uçak, tır, tren ve gemi için takvim üzerinde gösteren sayfa.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Afşar Global: Takvim">
+<meta property="og:description" content="Bugün yola çıksa ne zaman varır? Uçak, tır, tren ve gemi aynı takvimde.">
+<meta property="og:image" content="https://afsar-global.github.io/web/onizleme/6-paylasim.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../ortak/logo-isaret.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="stil.css">
+<script type="module" src="sayfa.js"></script>
+</head>
+<body>
+<a class="atla" href="#icerik" data-en="Skip to content">İçeriğe geç</a>
+
+<header class="ust" id="ust">
+  <a class="ust-logo" href="#ana" aria-label="Afşar Global, sayfanın başı" data-en-aria-label="Afşar Global, top of page"><svg viewBox="0 0 1690 568" aria-hidden="true"><use href="../ortak/logo.svg#yatay"/></svg></a>
+  <nav class="ust-nav" id="menu" aria-label="Ana menü" data-en-aria-label="Main menu">
+    <a href="#ornek" data-en="A sample shipment">Örnek taşıma</a>
+    <a href="#hizmetler" data-en="Services">Hizmetler</a>
+    <a href="#hakkimizda" data-en="About">Hakkımızda</a>
+    <a href="#sorular" data-en="Questions">Sorular</a>
+    <a href="#iletisim" data-en="Contact">İletişim</a>
+  </nav>
+  <div class="ust-sag">
+    <a class="ust-tel" href="tel:+905368779970">0536 877 99 70</a>
+    <div class="dil" role="group" aria-label="Dil" data-en-aria-label="Language">
+      <button type="button" data-dil="tr" aria-pressed="true" lang="tr" title="Türkçe">TR</button>
+      <button type="button" data-dil="en" aria-pressed="false" lang="en" title="English">EN</button>
+    </div>
+    <a class="dugme kucuk" href="#arama" data-en="Get a price">Fiyat alın</a>
+    <button class="menu-dugme" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menü" data-en-aria-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="icerik">
+  <section class="ana" id="ana" aria-labelledby="ana-bas">
+    <h1 class="yalniz-okuyucu" id="ana-bas" data-en="When will your cargo arrive?">Yükünüz ne zaman varır?</h1>
+    <form class="cumle" id="cumle">
+      <span class="c-satir"><span data-en="If it leaves "></span><span class="sec"><span class="sec-yazi" id="cikisYazi">Bugün</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg><select id="cikis" aria-label="Çıkış günü" data-en-aria-label="Departure day"><option value="0" data-en="today">Bugün</option><option value="1" data-en="tomorrow">Yarın</option><option value="7" data-en="next week">Haftaya</option><option value="30" data-en="next month">Gelecek ay</option></select></span><span data-en=","> yola çıksa</span></span>
+      <span class="c-satir"><span data-en="when does it reach "></span><span class="sec yer"><span class="sec-yazi" id="yerYazi">Hamburg’a</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg><select id="yer" aria-label="Varış yeri" data-en-aria-label="Destination"></select></span><span data-en="?"> ne zaman varır?</span></span>
+    </form>
+
+    <div class="takvim" id="takvim">
+      <div class="gunler" id="gunler" aria-hidden="true"></div>
+      <ul class="satirlar" id="satirlar" aria-label="Yola göre varış günleri" data-en-aria-label="Arrival days by mode">
+        <li><button type="button" class="satir" data-mod="hava" style="--a:3;--b:4" aria-pressed="false"><span class="dolu"><svg viewBox="0 0 48 32" aria-hidden="true"><path d="M46.5 16c0 1.7-2.5 3-5.5 3H30l-9 12.4h-4.4L20.9 19H11l-3.6 4.6H4.1L6.2 16 4.1 8.4h3.3L11 13h9.9L16.6.6H21L30 13h11c3 0 5.5 1.3 5.5 3z"/></svg></span><span class="tarali"></span><span class="yazi"><span class="ad">Havayolu, 2–3 gün</span> <b class="tarih"></b></span></button></li>
+        <li><button type="button" class="satir" data-mod="kara" style="--a:6;--b:8" aria-pressed="false"><span class="dolu"><svg viewBox="0 0 48 32" aria-hidden="true"><path d="M3 5h25a1.5 1.5 0 0 1 1.5 1.500V23H16.6a4.3 4.3 0 0 0-8.2 0H1.500V6.500A1.5 1.5 0 0 1 3 5zM32 10h6.5c1 0 2 .5 2.5 1.4l4.7 7V23h-3.4a4.3 4.3 0 0 0-8.2 0H32zm3 3v5h7l-3.200-5zM12.5 21.2a3.1 3.1 0 1 1 0 6.2 3.1 3.1 0 0 1 0-6.2zM38.2 21.2a3.1 3.1 0 1 1 0 6.2 3.1 3.1 0 0 1 0-6.2z" fill-rule="evenodd"/></svg></span><span class="tarali"></span><span class="yazi"><span class="ad">Karayolu, 5–7 gün</span> <b class="tarih"></b></span></button></li>
+        <li><button type="button" class="satir" data-mod="demir" style="--a:9;--b:11" aria-pressed="false"><span class="dolu"><svg viewBox="0 0 48 32" aria-hidden="true"><path d="M1.5 6H32c8 0 14 6.5 14 13 0 2-1.5 3.500-3.5 3.5h-41zm4 4v5.5h6V10zm9 0v5.5h6V10zm9 0v5.5h6V10zm9.500.2v5.3h7.600C39 12.4 36.3 10.6 33 10.2zM6 24.5h8v3H6zM30 24.5h8v3h-8zM1 29h46v1.800H1z" fill-rule="evenodd"/></svg></span><span class="tarali"></span><span class="yazi"><span class="ad">Demiryolu, 8–10 gün</span> <b class="tarih"></b></span></button></li>
+        <li><button type="button" class="satir" data-mod="deniz" style="--a:14;--b:18" aria-pressed="false"><span class="dolu"><svg viewBox="0 0 48 32" aria-hidden="true"><path d="M1.5 18.5h45L40 29H7.5zM5 5h5.5v11.500H5zM13 10.5h7v6h-7zM21.5 10.5h7v6h-7zM30 10.5h7v6h-7zM13 3h7v6h-7zM21.5 3h7v6h-7z"/></svg></span><span class="tarali"></span><span class="yazi"><span class="ad">Denizyolu, 13–17 gün</span> <b class="tarih"></b></span></button></li>
+      </ul>
+    </div>
+
+    <div class="oncelik">
+      <div class="oncelik-sec" role="group" aria-labelledby="onc-bas">
+        <p id="onc-bas" data-en="What matters most?">Sizin için hangisi önemli?</p>
+        <div class="secenekler">
+          <button type="button" data-oncelik="hiz" aria-pressed="false" data-en="Speed">Hız</button>
+          <button type="button" data-oncelik="fiyat" aria-pressed="false" data-en="Price">Fiyat</button>
+          <button type="button" data-oncelik="denge" aria-pressed="false" data-en="Balance">Denge</button>
+          <button type="button" data-oncelik="cevre" aria-pressed="false" data-en="Climate">Çevre</button>
+        </div>
+      </div>
+      <p class="oneri" id="oneri" aria-live="polite" data-en="Approximate times from Istanbul. Arrivals that fall on a weekend or holiday are moved to the next working day.">İstanbul çıkışlı, yaklaşık süreler. Hafta sonuna ya da tatile denk gelen varışı sonraki iş gününe yazdık.</p>
+      <a class="dugme" href="#arama" id="plan"><span id="planYazi" data-en="Get a price">Fiyat alın</span></a>
+    </div>
+  </section>
+
+  <section class="ornek" id="ornek" aria-labelledby="ornek-bas">
+    <div class="bas">
+      <h2 id="ornek-bas" data-en="Monday you write, the next Wednesday it is there.">Pazartesi yazarsınız, öteki çarşamba kapıda.</h2>
+      <p data-en="A sample shipment: 12 pallets by road from Bursa to Hamburg. Your own calendar comes with the offer, with real dates.">Örnek bir taşıma: Bursa’dan Hamburg’a karayoluyla 12 palet. Kendi takviminiz teklifle birlikte, gerçek tarihlerle gelir.</p>
+    </div>
+    <div class="hafta" id="hafta">
+      <ol class="olaylar">
+        <li class="olay mavi" style="--h:1;--c:1;--s:1;--k:1" data-t=".02"><time></time><b data-en="You write to us">Yükünüzü yazarsınız</b><span data-en="Where to, how much">Nereye, ne kadar</span></li>
+        <li class="olay mavi" style="--h:1;--c:1;--s:1;--k:2" data-t=".07"><time></time><b data-en="The price arrives">Fiyatınız gelir</b><span data-en="The same day">Aynı gün içinde</span></li>
+        <li class="olay lacivert" style="--h:1;--c:2;--s:1;--k:1" data-t=".16"><time></time><b data-en="You approve">Onaylarsınız</b><span data-en="We process it the same working day">Aynı iş günü işleme alırız</span></li>
+        <li class="olay sari" style="--h:1;--c:3;--s:1;--k:1" data-t=".26"><time></time><b data-en="Loading in Bursa">Bursa’da yükleme</b><span data-en="Customs papers travel with it">Gümrük belgeleri yükle gider</span></li>
+        <li class="olay sari" style="--h:1;--c:4;--s:4;--k:1" data-t=".36"><time></time><b data-en="On the road">Yolda</b><span data-en="You see where it is, live">Nerede olduğunu anlık görürsünüz</span></li>
+        <li class="olay sari" style="--h:2;--c:1;--s:2;--k:1" data-t=".72"><time></time><b data-en="On the road">Yolda</b><span data-en="Digital report in your inbox">Dijital rapor e-postanızda</span></li>
+        <li class="olay yesil" style="--h:2;--c:3;--s:1;--k:1" data-t=".9"><time></time><b data-en="Delivery in Hamburg">Hamburg’da teslim</b><span data-en="At the door">Kapıda</span></li>
+        <li class="olay mavi" style="--h:2;--c:4;--s:1;--k:1" data-t=".95"><time></time><b data-en="Proof of delivery">Teslim belgesi</b><span data-en="In your inbox">E-postanızda</span></li>
+        <li class="olay bos" style="--h:2;--c:5;--s:3;--k:1"><a href="#arama"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14"/></svg><b data-en="Put your cargo here">Buraya sizin yükünüzü yazalım</b></a></li>
+      </ol>
+      <i class="simdi" id="simdi" aria-hidden="true"></i>
+    </div>
+  </section>
+
+  <section class="hizmetler" id="hizmetler" aria-labelledby="hizmet-bas">
+    <div class="hiz-sol">
+      <h2 id="hizmet-bas" data-en="Which way for which cargo?">Hangi yük, hangi yolla?</h2>
+      <div class="hiz-liste" id="hizListe" role="tablist" aria-labelledby="hizmet-bas" aria-orientation="vertical">
+        <button type="button" role="tab" id="s-hava" aria-controls="yaprak" aria-selected="true" data-h="hava" data-en="Air freight">Havayolu</button>
+        <button type="button" role="tab" id="s-kara" aria-controls="yaprak" aria-selected="false" tabindex="-1" data-h="kara" data-en="Road freight">Karayolu</button>
+        <button type="button" role="tab" id="s-demir" aria-controls="yaprak" aria-selected="false" tabindex="-1" data-h="demir" data-en="Rail freight">Demiryolu</button>
+        <button type="button" role="tab" id="s-deniz" aria-controls="yaprak" aria-selected="false" tabindex="-1" data-h="deniz" data-en="Sea freight">Denizyolu</button>
+        <button type="button" role="tab" id="s-proje" aria-controls="yaprak" aria-selected="false" tabindex="-1" data-h="proje" data-en="Oversize and project">Açık yük ve proje</button>
+        <button type="button" role="tab" id="s-depo" aria-controls="yaprak" aria-selected="false" tabindex="-1" data-h="depo" data-en="Storage">Depolama</button>
+      </div>
+    </div>
+    <div class="blok" id="blok">
+      <span class="cilt" aria-hidden="true"></span>
+      <span class="alt-yaprak iki" aria-hidden="true"></span><span class="alt-yaprak" aria-hidden="true"></span>
+      <article class="yaprak" id="yaprak" role="tabpanel" aria-labelledby="s-hava" tabindex="0" data-h="hava">
+        <p class="y-ad">Havayolu</p>
+        <p class="y-sayi">2–7</p>
+        <p class="y-birim">gün, varış yerine göre</p>
+        <h3>Takvim sıkışıksa</h3>
+        <p class="y-metin">Numune, yedek parça, ilaç ya da duran bir üretim hattı için. En hızlısı, kilo başına en pahalısı.</p>
+        <p class="y-secenek">Ekspres kargo, charter uçuş, özel kargo</p>
+      </article>
+      <button type="button" class="cevir" id="cevir" data-en="Tear off the page">Yaprağı koparın</button>
+    </div>
+  </section>
+
+  <section class="yillar" id="hakkimizda" aria-labelledby="yil-bas">
+    <div class="bas">
+      <h2 id="yil-bas" data-en="On the calendar since 1967.">1967’den beri takvimdeyiz.</h2>
+      <p data-en="Afşar Global organises international transport from Istanbul. Below, every box is a year.">Afşar Global, İstanbul’dan uluslararası taşıma düzenliyor. Aşağıda her kutu bir yıl.</p>
+    </div>
+    <ol class="yil-izgara" id="yillar"></ol>
+  </section>
+
+  <section class="sorular" id="sorular" aria-labelledby="soru-bas">
+    <h2 id="soru-bas" data-en="About dates">Tarihlerle ilgili sorular</h2>
+    <div class="soru-liste">
+      <details name="soru" open><summary data-en="Are these dates certain?">Bu tarihler kesin mi?</summary><p data-en="No, they are approximate. Sailing and departure days, queues at the border and customs all move the date. The exact one is in your offer.">Hayır, yaklaşık. Gemi ve tren kalkış günleri, sınırdaki yoğunluk ve gümrük tarihi oynatır. Kesin olanı teklifinizde yazar.</p></details>
+      <details name="soru"><summary data-en="What if the date changes on the way?">Yolda tarih değişirse?</summary><p data-en="Every shipment is tracked live and reported digitally, so you see the new date as soon as we do.">Her taşıma anlık izlenir ve dijital olarak raporlanır. Yeni tarihi bizimle aynı anda görürsünüz.</p></details>
+      <details name="soru"><summary data-en="How early should I write?">Ne kadar önceden yazmalıyım?</summary><p data-en="We send the price the same day. Writing a few days before loading makes it easier to find the right vehicle or container space.">Fiyatı aynı gün göndeririz. Uygun aracı ya da konteyner yerini bulmak için yüklemeden birkaç gün önce yazmanız işi kolaylaştırır.</p></details>
+      <details name="soru"><summary data-en="Which papers will I need?">Hangi belgeler gerekecek?</summary><p data-en="The commercial invoice and the packing list are enough to start. We tell you what else customs may ask for and can handle the clearance.">Başlamak için ticari fatura ve çeki listesi yeterli. Gümrüğün isteyebileceği öteki belgeleri söyler, isterseniz gümrüklemeyi de biz yaparız.</p></details>
+      <details name="soru"><summary data-en="Can my cargo wait in Istanbul?">Yüküm İstanbul’da bekleyebilir mi?</summary><p data-en="Yes. General, cold and bonded storage are available until you are ready to ship.">Bekleyebilir. Yola çıkacağı güne kadar genel, soğuk ya da gümrüklü depoda tutarız.</p></details>
+    </div>
+  </section>
+
+  <section class="arama" id="arama" aria-labelledby="ara-bas">
+    <div class="bas">
+      <h2 id="ara-bas" data-en="When should we call you?">Sizi ne zaman arayalım?</h2>
+      <p data-en="Pick an hour, leave your number. We call with the price and the exact dates.">Saati seçin, numaranızı bırakın. Fiyat ve kesin tarihlerle arayalım.</p>
+    </div>
+    <form class="randevu" id="randevu" novalidate>
+      <fieldset class="saatler"><legend class="yalniz-okuyucu" data-en="Day and hour">Gün ve saat</legend><div class="gun-sec" id="gunSec" role="tablist" aria-label="Gün" data-en-aria-label="Day"></div><div class="saat-izgara" id="saatIzgara"></div></fieldset>
+      <div class="kunye">
+        <p class="secilen" id="secilen" aria-live="polite"></p>
+        <p class="plan-ozet" id="planOzet" hidden><span></span><button type="button" id="planSil" data-en="Remove">Kaldır</button></p>
+        <div class="alan"><label for="ad" data-en="Your name">Adınız</label><input id="ad" autocomplete="name" aria-describedby="ad-hata"><p class="hata" id="ad-hata" hidden></p></div>
+        <div class="alan"><label for="tel" data-en="Phone number">Telefon numaranız</label><input id="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xx xxx xx xx" aria-describedby="tel-hata"><p class="hata" id="tel-hata" hidden></p></div>
+        <button class="dugme" type="submit" data-en="Call me then">Bu saatte arayın</button>
+        <p class="ya-da"><span data-en="Or write now:">Ya da şimdi yazın:</span> <a id="wa" href="https://wa.me/905368779970" target="_blank" rel="noopener">WhatsApp</a>, <a href="mailto:pricing@afsarglobal.com" id="posta" data-en="email">e-posta</a></p>
+      </div>
+      <div class="tamam" id="tamam" tabindex="-1" hidden><p class="tamam-saat" id="tamamSaat"></p><p data-en="We have your number. Talk soon.">Numaranızı aldık. Görüşmek üzere.</p><p class="not" data-en="This page is a design draft, so nothing was sent. On the live site it goes to pricing@afsarglobal.com.">Bu sayfa bir tasarım taslağı olduğu için talep gönderilmedi. Yayındaki sitede pricing@afsarglobal.com adresine gider.</p><button type="button" class="metin-bag" id="yeniden" data-en="Pick another hour">Başka saat seçin</button></div>
+    </form>
+  </section>
+</main>
+
+<div class="alt-cubuk"><a class="dugme acik-d" href="tel:+905368779970" data-en="Call">Arayın</a><a class="dugme" href="#arama" data-en="We will call you">Sizi arayalım</a></div>
+
+<footer class="son" id="iletisim">
+  <svg class="son-logo" viewBox="0 0 1690 568" role="img" aria-label="Afşar Global"><use href="../ortak/logo.svg#yatay"/></svg>
+  <p class="son-tel"><a href="tel:+905368779970">0536 877 99 70</a><span class="mesai"><i aria-hidden="true"></i><span data-mesai></span></span></p>
+  <address data-yalniz="tr">Sweet Life, Yenişehir Mah. Sümbül Sk.<br>No: 6/1 İç Kapı No: 5, Pendik / İstanbul</address>
+  <address data-yalniz="en">Sweet Life, Yenişehir Mah. Sümbül Sk.<br>No: 6/1 İç Kapı No: 5, Pendik, Istanbul, Türkiye</address>
+  <p class="son-bag"><a href="https://wa.me/905368779970" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:pricing@afsarglobal.com">pricing@afsarglobal.com</a></p>
+  <p class="son-not">© Afşar Global Lojistik ve Ticaret Ltd. Şti.</p>
+</footer>
+<script type="module" src="../ortak/sunum.js"></script>
+</body>
+</html>
